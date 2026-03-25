@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagementSystem.API", "LibraryManagementSystem.API\LibraryManagementSystem.API.csproj", "{BC8C2C6B-2668-4759-96E4-7FAE6F57D3FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC8C2C6B-2668-4759-96E4-7FAE6F57D3FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC8C2C6B-2668-4759-96E4-7FAE6F57D3FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC8C2C6B-2668-4759-96E4-7FAE6F57D3FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC8C2C6B-2668-4759-96E4-7FAE6F57D3FA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21AB5D29-44DB-463E-AC06-B2C18630424A}
+	EndGlobalSection
+EndGlobal

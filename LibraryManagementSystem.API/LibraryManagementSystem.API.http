@@ -1,0 +1,6 @@
+@LibraryManagementSystem.API_HostAddress = http://localhost:5048
+
+GET {{LibraryManagementSystem.API_HostAddress}}/swagger/
+Accept: application/json
+
+###
